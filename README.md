@@ -22,13 +22,9 @@ Linux를 기반으로 인프라 전반의 기술을 학습하고, 각 구성 요
 - [ZeroDefect Infrastructure](https://github.com/junhwan12/zerodefect-podman) · Kubernetes 이전과 HAProxy 장애 복구, DB 2개 복원
 - [AI Workout Coach](https://github.com/junhwan12/ai-workout-coach) · 영상 생성 파이프라인과 GPU 메모리 관리
 
-## GitHub 활동 기록 · 주요 커밋
+## GitHub 활동 기록
 
-| 저장소 | 변경 내용 |
-|:---|:---|
-| AI Workout Coach | [영상 생성 전 Qwen의 GPU 메모리 해제](https://github.com/junhwan12/ai-workout-coach/commit/7e3433af91a59a60f9b3bea27780627816ffbf2b) |
-| TADA MVP | [자정 이후 운행 날짜 보정과 중복 시간대 검사](https://github.com/junhwan12/tada-mvp/commit/8d610d571eb6b516e161b579145bd19e842b6c50) |
-| ZeroDefect | [검사 이미지 자동 정리 시 보호 대상 제외](https://github.com/junhwan12/zerodefect-podman/commit/e59509e9c9cd1e0cf2d0e17226e2749138362511) |
+[![장준환의 일별 GitHub 기여도](https://ghchart.rshah.org/1876bd/junhwan12)](https://github.com/junhwan12?tab=overview)
 
 ## Certifications
 
