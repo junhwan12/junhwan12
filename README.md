@@ -1,4 +1,4 @@
-# 장준환 | System · Infrastructure · Cloud
+![장준환 | System · Infrastructure · Cloud](assets/banner.jpg)
 
 시스템·인프라 엔지니어를 목표로 공부하고 있습니다.
 
@@ -8,7 +8,12 @@ Linux를 기반으로 인프라 전반의 기술을 학습하고, 각 구성 요
 
 ## Tech Stack
 
-![Linux, Docker, Kubernetes, Nginx, PostgreSQL, Prometheus, Grafana, GitHub Actions, Jenkins, Python, FastAPI, PyTorch](https://skillicons.dev/icons?i=linux,docker,kubernetes,nginx,postgres,prometheus,grafana,githubactions,jenkins,py,fastapi,pytorch&perline=6&theme=light)
+| 분야 | 수행 경험 |
+|:---|:---|
+| **시스템**<br><img src="https://skillicons.dev/icons?i=linux,docker,kubernetes&theme=light" height="30" alt="linux,docker,kubernetes"> | Linux에서 Docker Compose 서비스를 Kubernetes로 이전 |
+| **네트워크·저장소**<br><img src="https://skillicons.dev/icons?i=nginx,postgres&theme=light" height="30" alt="nginx,postgres"> | HAProxy 경로 수정으로 외부 접속 복구 · PostgreSQL DB 2개 복원 |
+| **배포 자동화**<br><img src="https://skillicons.dev/icons?i=githubactions,jenkins&theme=light" height="30" alt="githubactions,jenkins"> | GitHub Actions로 테스트와 이미지 빌드 자동화 · Jenkins로 kind 배포 실습 |
+| **모니터링**<br><img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=light" height="30" alt="prometheus,grafana"> | Prometheus 지표 추가 · Grafana 연동과 Loki 로그 조회 확인 |
 
 ## 서비스 프로젝트
 
