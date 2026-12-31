@@ -14,8 +14,6 @@ query($start: DateTime!, $end: DateTime!) {
       contributionCalendar { weeks { contributionDays { date contributionCount } } }
       totalCommitContributions
       totalPullRequestContributions
-      totalIssueContributions
-      totalPullRequestReviewContributions
       commitContributionsByRepository(maxRepositories:100) {
         repository { nameWithOwner isPrivate }
         contributions { totalCount }
@@ -50,16 +48,11 @@ def render(data, dark):
     repos = sorted(((r["repository"]["nameWithOwner"], r["contributions"]["totalCount"])
                     for r in data["commitContributionsByRepository"]
                     if not r["repository"]["isPrivate"]), key=lambda r: (-r[1], r[0]))
-    types = dict(Commits=data["totalCommitContributions"],
-                 PRs=data["totalPullRequestContributions"],
-                 Issues=data["totalIssueContributions"],
-                 Reviews=data["totalPullRequestReviewContributions"])
     bg, ink, muted, grid, blue = (
         ("#0d1117", "#edf4ff", "#a4b5cb", "#212d3c", "#64b6ff") if dark else
         ("#ffffff", "#142c47", "#526780", "#e8eff7", "#126bc1"))
-    colors = [blue, "#41a6ac", "#9274d7", "#db9143"]
-    svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="900" height="556" '
-           'viewBox="0 0 900 556" font-family="DejaVu Sans, sans-serif">',
+    svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="640" height="510" '
+           'viewBox="0 0 640 510" font-family="DejaVu Sans, sans-serif">',
            '<title>GitHub activity over 365 days</title>']
     add = svg.append
 
@@ -70,63 +63,50 @@ def render(data, dark):
     def box(x, y, w, h, color, radius=3):
         add(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{radius}" fill="{color}"/>')
 
-    box(0, 0, 900, 556, bg, 14)
-    label(26, 31, "DEVELOPMENT ACTIVITY", 15, blue, 700)
-    label(874, 31, f"{dates[0]:%d %b %Y} – {dates[-1]:%d %b %Y}", 14, muted, anchor="end")
-    stats = [("Contributions", sum(counts)), ("Pull requests", types["PRs"]),
-             ("Active days", sum(n > 0 for n in counts)), ("Public commit repos", len(repos))]
+    box(0, 0, 640, 510, bg, 12)
+    label(20, 30, "Last 365 days", 18, ink, 700)
+    label(620, 30, f"{dates[0]:%d %b %Y} – {dates[-1]:%d %b %Y}", 16, muted, anchor="end")
+    stats = [
+        ("Contributions", sum(counts)),
+        ("Active days", sum(n > 0 for n in counts)),
+        ("Commits", data["totalCommitContributions"]),
+        ("Pull requests", data["totalPullRequestContributions"]),
+    ]
+    box(20, 47, 600, 82, grid, 10)
     for i, (name, value) in enumerate(stats):
-        x = 26 + i*215
-        box(x, 48, 203, 76, grid, 9)
-        label(x+15, 73, name, 14, muted)
-        label(x+15, 108, f"{value:,}" + ("+" if i == 3 and len(repos) == 100 else ""), 28, ink, 700)
+        x = 95 + i*150
+        label(x, 74, name, 17, muted, anchor="middle")
+        label(x, 113, f"{value:,}", 31, ink, 700, "middle")
 
-    label(26, 157, "Weekly contributions", 17, ink, 700)
+    label(20, 168, "Weekly contributions", 21, ink, 700)
+    label(620, 168, "52 weeks · excluding today", 16, muted, anchor="end")
     weekly = [sum(counts[i:i+7]) for i in range(0, 364, 7)]
-    label(874, 157, "52 weeks · today excluded", 13, muted, anchor="end")
     peak = max(1, max(weekly))
     for n in sorted({0, peak//2, peak}):
-        y = 257-round(83*n/peak)
-        label(58, y+4, n, 12, muted, anchor="end")
-        box(67, y, 807, 1, grid)
-    points = " ".join(f"{67+round(i*807/51)},{257-round(v*83/peak)}" for i, v in enumerate(weekly))
-    add(f'<polygon points="67,257 {points} 874,257" fill="{blue}" opacity=".12"/>')
+        y = 267-round(78*n/peak)
+        label(52, y+5, n, 15, muted, anchor="end")
+        box(61, y, 559, 1, grid)
+    points = " ".join(f"{61+round(i*559/51)},{267-round(v*78/peak)}"
+                      for i, v in enumerate(weekly))
+    add(f'<polygon points="61,267 {points} 620,267" fill="{blue}" opacity=".12"/>')
     add(f'<polyline points="{points}" stroke="{blue}" fill="none" stroke-width="3" stroke-linejoin="round"/>')
-    for i in (0, 10, 20, 30, 40, 51):
-        label(67+round(i*807/51), 278, dates[i*7].strftime("%b %d"), 12, muted, anchor="middle")
+    for i in (0, 13, 26, 39, 51):
+        label(61+round(i*559/51), 291, dates[i*7].strftime("%b %d"), 15,
+              muted, anchor="end" if i == 51 else "middle")
 
-    label(26, 316, "Top public repositories", 17, ink, 700)
-    label(495, 316, "Commits", 13, muted, anchor="end")
+    label(20, 335, "Top public repositories", 21, ink, 700)
+    label(620, 335, "Commits", 17, muted, anchor="end")
     if not repos:
-        label(26, 360, "No public commits", 14, muted)
+        label(20, 380, "No public commits", 18, muted)
     for i, (name, count) in enumerate(repos[:4]):
-        y = 345+i*29
-        label(26, y, name if len(name) <= 31 else name[:12]+"…"+name[-17:], 13)
-        box(309, y-9, 132, 8, grid)
-        box(309, y-9, max(1, round(132*count/max(1, repos[0][1]))), 8, blue)
-        label(495, y, count, anchor="end")
-    box(523, 302, 1, 140, grid)
-    label(552, 316, "Contribution types", 17, ink, 700)
-    offset = 0
-    for i, (name, count) in enumerate(types.items()):
-        length = 251.33*count/max(1, sum(types.values()))
-        if length:
-            add(f'<circle cx="605" cy="386" r="40" fill="none" stroke="{colors[i]}" '
-                f'stroke-width="17" stroke-dasharray="{length:.3f} 252" '
-                f'stroke-dashoffset="{-offset:.3f}" transform="rotate(-90 605 386)"/>')
-        offset += length
-        box(687, 336+i*29, 10, 10, colors[i])
-        label(708, 346+i*29, name)
-        label(874, 346+i*29, count, anchor="end")
-    label(26, 473, "Daily contributions", 17, ink, 700)
-    palette = [grid, "#afd7fb", "#6cb6f3", "#3289dc", "#14549b"]
-    for i, n in enumerate(counts):
-        j = i + dates[0].weekday()
-        level = 0 if not n else 1+int(3*(n/max(counts))**0.5)
-        box(26+16*(j//7), 484+9*(j%7), 13, 7, palette[level], 2)
-    for i, color in enumerate(palette):
-        box(790+i*17, 463, 13, 9, color)
-    label(781, 472, "Less", 12, muted, anchor="end")
+        y = 374+i*37
+        short = name.removeprefix("junhwan12/")
+        if len(short) > 30:
+            short = short[:12]+"…"+short[-15:]
+        label(20, y, short, 18)
+        box(360, y-12, 190, 10, grid, 5)
+        box(360, y-12, max(2, round(190*count/max(1, repos[0][1]))), 10, blue, 5)
+        label(620, y, f"{count:,}", 19, ink, 700, "end")
     add("</svg>")
     output = "\n".join(svg)
     ET.fromstring(output)
