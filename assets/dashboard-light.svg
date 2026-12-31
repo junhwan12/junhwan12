@@ -3,7 +3,7 @@
 <rect x="0" y="0" width="800" height="354" rx="12" fill="#ffffff"/>
 <rect x="10" y="6" width="189" height="60" rx="9" fill="#e8eff7"/>
 <text x="22" y="42" fill="#526780" font-size="15" font-weight="400" text-anchor="start">Contributions</text>
-<text x="187" y="44" fill="#142c47" font-size="22" font-weight="700" text-anchor="end">194</text>
+<text x="187" y="44" fill="#142c47" font-size="22" font-weight="700" text-anchor="end">195</text>
 <rect x="207" y="6" width="189" height="60" rx="9" fill="#e8eff7"/>
 <text x="219" y="42" fill="#526780" font-size="15" font-weight="400" text-anchor="start">Active Days</text>
 <text x="384" y="44" fill="#142c47" font-size="22" font-weight="700" text-anchor="end">30</text>
@@ -17,41 +17,41 @@
 <text x="786" y="99" fill="#526780" font-size="15" font-weight="400" text-anchor="end">최근 90일  ·  2026.10.03 – 2026.12.31</text>
 <rect x="10" y="180" width="780" height="1" rx="3" fill="#e8eff7"/>
 <text x="38" y="172" fill="#526780" font-size="14" font-weight="600" text-anchor="middle">0</text>
-<text x="38" y="200" fill="#526780" font-size="14" font-weight="400" text-anchor="middle">10.03</text>
+<text x="38" y="200" fill="#526780" font-size="13" font-weight="400" text-anchor="middle">10월 1주</text>
 <text x="94" y="172" fill="#526780" font-size="14" font-weight="600" text-anchor="middle">0</text>
-<text x="94" y="200" fill="#526780" font-size="14" font-weight="400" text-anchor="middle">10.05</text>
+<text x="94" y="200" fill="#526780" font-size="13" font-weight="400" text-anchor="middle">10월 2주</text>
 <text x="149" y="172" fill="#526780" font-size="14" font-weight="600" text-anchor="middle">0</text>
-<text x="149" y="200" fill="#526780" font-size="14" font-weight="400" text-anchor="middle">10.12</text>
+<text x="149" y="200" fill="#526780" font-size="13" font-weight="400" text-anchor="middle">10월 3주</text>
 <text x="205" y="172" fill="#526780" font-size="14" font-weight="600" text-anchor="middle">0</text>
-<text x="205" y="200" fill="#526780" font-size="14" font-weight="400" text-anchor="middle">10.19</text>
+<text x="205" y="200" fill="#526780" font-size="13" font-weight="400" text-anchor="middle">10월 4주</text>
 <text x="261" y="172" fill="#526780" font-size="14" font-weight="600" text-anchor="middle">0</text>
-<text x="261" y="200" fill="#526780" font-size="14" font-weight="400" text-anchor="middle">10.26</text>
+<text x="261" y="200" fill="#526780" font-size="13" font-weight="400" text-anchor="middle">10월 5주</text>
 <rect x="301" y="172" width="30" height="8" rx="3" fill="#126bc1"/>
 <text x="316" y="164" fill="#142c47" font-size="14" font-weight="600" text-anchor="middle">10</text>
-<text x="316" y="200" fill="#526780" font-size="14" font-weight="400" text-anchor="middle">11.02</text>
+<text x="316" y="200" fill="#526780" font-size="13" font-weight="400" text-anchor="middle">11월 1주</text>
 <rect x="357" y="170" width="30" height="10" rx="3" fill="#126bc1"/>
 <text x="372" y="162" fill="#142c47" font-size="14" font-weight="600" text-anchor="middle">12</text>
-<text x="372" y="200" fill="#526780" font-size="14" font-weight="400" text-anchor="middle">11.09</text>
+<text x="372" y="200" fill="#526780" font-size="13" font-weight="400" text-anchor="middle">11월 2주</text>
 <rect x="413" y="145" width="30" height="35" rx="3" fill="#126bc1"/>
 <text x="428" y="137" fill="#142c47" font-size="14" font-weight="600" text-anchor="middle">43</text>
-<text x="428" y="200" fill="#526780" font-size="14" font-weight="400" text-anchor="middle">11.16</text>
+<text x="428" y="200" fill="#526780" font-size="13" font-weight="400" text-anchor="middle">11월 3주</text>
 <rect x="469" y="170" width="30" height="10" rx="3" fill="#126bc1"/>
 <text x="484" y="162" fill="#142c47" font-size="14" font-weight="600" text-anchor="middle">13</text>
-<text x="484" y="200" fill="#526780" font-size="14" font-weight="400" text-anchor="middle">11.23</text>
+<text x="484" y="200" fill="#526780" font-size="13" font-weight="400" text-anchor="middle">11월 4주</text>
 <rect x="524" y="174" width="30" height="6" rx="3" fill="#126bc1"/>
 <text x="539" y="166" fill="#142c47" font-size="14" font-weight="600" text-anchor="middle">7</text>
-<text x="539" y="200" fill="#526780" font-size="14" font-weight="400" text-anchor="middle">11.30</text>
+<text x="539" y="200" fill="#526780" font-size="13" font-weight="400" text-anchor="middle">12월 1주</text>
 <text x="595" y="172" fill="#526780" font-size="14" font-weight="600" text-anchor="middle">0</text>
-<text x="595" y="200" fill="#526780" font-size="14" font-weight="400" text-anchor="middle">12.07</text>
+<text x="595" y="200" fill="#526780" font-size="13" font-weight="400" text-anchor="middle">12월 2주</text>
 <rect x="636" y="127" width="30" height="53" rx="3" fill="#126bc1"/>
 <text x="651" y="119" fill="#142c47" font-size="14" font-weight="600" text-anchor="middle">66</text>
-<text x="651" y="200" fill="#526780" font-size="14" font-weight="400" text-anchor="middle">12.14</text>
+<text x="651" y="200" fill="#526780" font-size="13" font-weight="400" text-anchor="middle">12월 3주</text>
 <rect x="691" y="170" width="30" height="10" rx="3" fill="#126bc1"/>
 <text x="706" y="162" fill="#142c47" font-size="14" font-weight="600" text-anchor="middle">12</text>
-<text x="706" y="200" fill="#526780" font-size="14" font-weight="400" text-anchor="middle">12.21</text>
-<rect x="747" y="155" width="30" height="25" rx="3" fill="#126bc1"/>
-<text x="762" y="147" fill="#142c47" font-size="14" font-weight="600" text-anchor="middle">31</text>
-<text x="762" y="200" fill="#526780" font-size="14" font-weight="400" text-anchor="middle">12.28</text>
+<text x="706" y="200" fill="#526780" font-size="13" font-weight="400" text-anchor="middle">12월 4주</text>
+<rect x="747" y="154" width="30" height="26" rx="3" fill="#126bc1"/>
+<text x="762" y="146" fill="#142c47" font-size="14" font-weight="600" text-anchor="middle">32</text>
+<text x="762" y="200" fill="#526780" font-size="13" font-weight="400" text-anchor="middle">12월 5주</text>
 <text x="14" y="235" fill="#142c47" font-size="18" font-weight="700" text-anchor="start">월별 활동 일수</text>
 <text x="489" y="235" fill="#526780" font-size="14" font-weight="400" text-anchor="end">활동일 / 집계일</text>
 <text x="14" y="261" fill="#142c47" font-size="16" font-weight="700" text-anchor="start">10월</text>
