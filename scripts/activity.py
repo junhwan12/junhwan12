@@ -80,6 +80,7 @@ def render(data, dark):
 
     label(14, 99, "주간 기여 추이", 18, ink, 700)
     label(786, 99, f"최근 365일  ·  {dates[0]:%Y.%m.%d} – {dates[-1]:%Y.%m.%d}", 15, muted, anchor="end")
+    # Exclude the current partial day from the 52 complete weeks.
     weekly = [sum(counts[i:i+7]) for i in range(0, 364, 7)]
     peak = max(1, max(weekly))
     for n in sorted({0, peak//2, peak}):
