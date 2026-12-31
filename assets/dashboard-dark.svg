@@ -1,65 +1,76 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="354" viewBox="0 0 800 354" font-family="Arial, Noto Sans CJK KR, Malgun Gothic, sans-serif">
-<title>최근 365일 GitHub 활동</title>
+<title>최근 90일 GitHub 활동</title>
 <rect x="0" y="0" width="800" height="354" rx="12" fill="#0d1117"/>
 <rect x="10" y="6" width="189" height="60" rx="9" fill="#212d3c"/>
 <text x="22" y="42" fill="#a4b5cb" font-size="15" font-weight="400" text-anchor="start">Contributions</text>
-<text x="187" y="44" fill="#edf4ff" font-size="22" font-weight="700" text-anchor="end">183</text>
+<text x="187" y="44" fill="#edf4ff" font-size="22" font-weight="700" text-anchor="end">181</text>
 <rect x="207" y="6" width="189" height="60" rx="9" fill="#212d3c"/>
 <text x="219" y="42" fill="#a4b5cb" font-size="15" font-weight="400" text-anchor="start">Active Days</text>
-<text x="384" y="44" fill="#edf4ff" font-size="22" font-weight="700" text-anchor="end">31</text>
+<text x="384" y="44" fill="#edf4ff" font-size="22" font-weight="700" text-anchor="end">30</text>
 <rect x="404" y="6" width="189" height="60" rx="9" fill="#212d3c"/>
-<text x="416" y="42" fill="#a4b5cb" font-size="15" font-weight="400" text-anchor="start">Commits</text>
-<text x="581" y="44" fill="#edf4ff" font-size="22" font-weight="700" text-anchor="end">152</text>
+<text x="416" y="42" fill="#a4b5cb" font-size="15" font-weight="400" text-anchor="start">Active Weeks</text>
+<text x="581" y="44" fill="#edf4ff" font-size="22" font-weight="700" text-anchor="end">8</text>
 <rect x="601" y="6" width="189" height="60" rx="9" fill="#212d3c"/>
-<text x="613" y="42" fill="#a4b5cb" font-size="15" font-weight="400" text-anchor="start">PRs</text>
-<text x="778" y="44" fill="#edf4ff" font-size="22" font-weight="700" text-anchor="end">26</text>
+<text x="613" y="42" fill="#a4b5cb" font-size="15" font-weight="400" text-anchor="start">Weekly Streak</text>
+<text x="778" y="44" fill="#edf4ff" font-size="22" font-weight="700" text-anchor="end">3</text>
 <text x="14" y="99" fill="#edf4ff" font-size="18" font-weight="700" text-anchor="start">주간 기여 추이</text>
-<text x="786" y="99" fill="#a4b5cb" font-size="15" font-weight="400" text-anchor="end">최근 365일  ·  2026.01.01 – 2026.12.31</text>
-<text x="38" y="176" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="end">0</text>
-<rect x="48" y="171" width="738" height="1" rx="3" fill="#212d3c"/>
-<text x="38" y="149" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="end">32</text>
-<rect x="48" y="144" width="738" height="1" rx="3" fill="#212d3c"/>
-<text x="38" y="121" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="end">65</text>
-<rect x="48" y="116" width="738" height="1" rx="3" fill="#212d3c"/>
-<polygon points="48,171 48,171 62,171 77,171 91,171 106,171 120,171 135,171 149,171 164,171 178,171 193,171 207,171 222,171 236,171 251,171 265,171 280,171 294,171 308,171 323,171 337,171 352,171 366,171 381,171 395,171 410,171 424,171 439,171 453,171 468,171 482,171 497,171 511,171 526,171 540,169 554,171 569,171 583,171 598,171 612,171 627,171 641,171 656,171 670,164 685,162 699,152 714,143 728,166 743,167 757,116 772,170 786,146 786,171" fill="#64b6ff" opacity=".12"/>
-<polyline points="48,171 62,171 77,171 91,171 106,171 120,171 135,171 149,171 164,171 178,171 193,171 207,171 222,171 236,171 251,171 265,171 280,171 294,171 308,171 323,171 337,171 352,171 366,171 381,171 395,171 410,171 424,171 439,171 453,171 468,171 482,171 497,171 511,171 526,171 540,169 554,171 569,171 583,171 598,171 612,171 627,171 641,171 656,171 670,164 685,162 699,152 714,143 728,166 743,167 757,116 772,170 786,146" stroke="#64b6ff" fill="none" stroke-width="3" stroke-linejoin="round"/>
-<text x="48" y="192" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="middle">01.01</text>
-<text x="193" y="192" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="middle">03.12</text>
-<text x="337" y="192" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="middle">05.21</text>
-<text x="482" y="192" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="middle">07.30</text>
-<text x="627" y="192" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="middle">10.08</text>
-<text x="786" y="192" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="end">12.24</text>
-<text x="14" y="228" fill="#edf4ff" font-size="18" font-weight="700" text-anchor="start">공개 저장소별 커밋</text>
-<text x="14" y="256" fill="#edf4ff" font-size="16" font-weight="400" text-anchor="start">zerodefect-podman</text>
-<rect x="270" y="245" width="142" height="9" rx="4" fill="#212d3c"/>
-<rect x="270" y="245" width="142" height="9" rx="4" fill="#64b6ff"/>
-<text x="462" y="256" fill="#edf4ff" font-size="16" font-weight="700" text-anchor="end">66</text>
-<text x="14" y="284" fill="#edf4ff" font-size="16" font-weight="400" text-anchor="start">team-zerodefect/zerodefect</text>
-<rect x="270" y="273" width="142" height="9" rx="4" fill="#212d3c"/>
-<rect x="270" y="273" width="138" height="9" rx="4" fill="#64b6ff"/>
-<text x="462" y="284" fill="#edf4ff" font-size="16" font-weight="700" text-anchor="end">64</text>
-<text x="14" y="312" fill="#edf4ff" font-size="16" font-weight="400" text-anchor="start">junhwan12</text>
-<rect x="270" y="301" width="142" height="9" rx="4" fill="#212d3c"/>
-<rect x="270" y="301" width="22" height="9" rx="4" fill="#64b6ff"/>
-<text x="462" y="312" fill="#edf4ff" font-size="16" font-weight="700" text-anchor="end">10</text>
-<text x="14" y="340" fill="#edf4ff" font-size="16" font-weight="400" text-anchor="start">tada-mvp</text>
-<rect x="270" y="329" width="142" height="9" rx="4" fill="#212d3c"/>
-<rect x="270" y="329" width="13" height="9" rx="4" fill="#64b6ff"/>
-<text x="462" y="340" fill="#edf4ff" font-size="16" font-weight="700" text-anchor="end">6</text>
-<rect x="483" y="213" width="1" height="131" rx="3" fill="#212d3c"/>
-<text x="505" y="228" fill="#edf4ff" font-size="18" font-weight="700" text-anchor="start">활동 유형</text>
-<circle cx="554" cy="294" r="38" fill="none" stroke="#64b6ff" stroke-width="16" stroke-dasharray="203.885 240" stroke-dashoffset="0.000" transform="rotate(-90 554 294)"/>
-<rect x="623" y="245" width="10" height="10" rx="3" fill="#64b6ff"/>
-<text x="644" y="256" fill="#edf4ff" font-size="16" font-weight="400" text-anchor="start">Commits</text>
-<text x="786" y="256" fill="#edf4ff" font-size="16" font-weight="700" text-anchor="end">152</text>
-<circle cx="554" cy="294" r="38" fill="none" stroke="#43b6af" stroke-width="16" stroke-dasharray="34.875 240" stroke-dashoffset="-203.885" transform="rotate(-90 554 294)"/>
-<rect x="623" y="273" width="10" height="10" rx="3" fill="#43b6af"/>
-<text x="644" y="284" fill="#edf4ff" font-size="16" font-weight="400" text-anchor="start">PRs</text>
-<text x="786" y="284" fill="#edf4ff" font-size="16" font-weight="700" text-anchor="end">26</text>
-<rect x="623" y="301" width="10" height="10" rx="3" fill="#9882d8"/>
-<text x="644" y="312" fill="#edf4ff" font-size="16" font-weight="400" text-anchor="start">Reviews</text>
-<text x="786" y="312" fill="#edf4ff" font-size="16" font-weight="700" text-anchor="end">0</text>
-<rect x="623" y="329" width="10" height="10" rx="3" fill="#df994b"/>
-<text x="644" y="340" fill="#edf4ff" font-size="16" font-weight="400" text-anchor="start">Issues</text>
-<text x="786" y="340" fill="#edf4ff" font-size="16" font-weight="700" text-anchor="end">0</text>
+<text x="786" y="99" fill="#a4b5cb" font-size="15" font-weight="400" text-anchor="end">최근 90일  ·  2026.10.03 – 2026.12.31</text>
+<rect x="10" y="180" width="780" height="1" rx="3" fill="#212d3c"/>
+<text x="38" y="172" fill="#a4b5cb" font-size="14" font-weight="600" text-anchor="middle">0</text>
+<text x="38" y="200" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="middle">10.03</text>
+<text x="94" y="172" fill="#a4b5cb" font-size="14" font-weight="600" text-anchor="middle">0</text>
+<text x="94" y="200" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="middle">10.05</text>
+<text x="149" y="172" fill="#a4b5cb" font-size="14" font-weight="600" text-anchor="middle">0</text>
+<text x="149" y="200" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="middle">10.12</text>
+<text x="205" y="172" fill="#a4b5cb" font-size="14" font-weight="600" text-anchor="middle">0</text>
+<text x="205" y="200" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="middle">10.19</text>
+<text x="261" y="172" fill="#a4b5cb" font-size="14" font-weight="600" text-anchor="middle">0</text>
+<text x="261" y="200" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="middle">10.26</text>
+<rect x="301" y="172" width="30" height="8" rx="3" fill="#64b6ff"/>
+<text x="316" y="164" fill="#edf4ff" font-size="14" font-weight="600" text-anchor="middle">10</text>
+<text x="316" y="200" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="middle">11.02</text>
+<rect x="357" y="170" width="30" height="10" rx="3" fill="#64b6ff"/>
+<text x="372" y="162" fill="#edf4ff" font-size="14" font-weight="600" text-anchor="middle">12</text>
+<text x="372" y="200" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="middle">11.09</text>
+<rect x="413" y="145" width="30" height="35" rx="3" fill="#64b6ff"/>
+<text x="428" y="137" fill="#edf4ff" font-size="14" font-weight="600" text-anchor="middle">43</text>
+<text x="428" y="200" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="middle">11.16</text>
+<rect x="469" y="170" width="30" height="10" rx="3" fill="#64b6ff"/>
+<text x="484" y="162" fill="#edf4ff" font-size="14" font-weight="600" text-anchor="middle">13</text>
+<text x="484" y="200" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="middle">11.23</text>
+<rect x="524" y="174" width="30" height="6" rx="3" fill="#64b6ff"/>
+<text x="539" y="166" fill="#edf4ff" font-size="14" font-weight="600" text-anchor="middle">7</text>
+<text x="539" y="200" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="middle">11.30</text>
+<text x="595" y="172" fill="#a4b5cb" font-size="14" font-weight="600" text-anchor="middle">0</text>
+<text x="595" y="200" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="middle">12.07</text>
+<rect x="636" y="127" width="30" height="53" rx="3" fill="#64b6ff"/>
+<text x="651" y="119" fill="#edf4ff" font-size="14" font-weight="600" text-anchor="middle">66</text>
+<text x="651" y="200" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="middle">12.14</text>
+<rect x="691" y="170" width="30" height="10" rx="3" fill="#64b6ff"/>
+<text x="706" y="162" fill="#edf4ff" font-size="14" font-weight="600" text-anchor="middle">12</text>
+<text x="706" y="200" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="middle">12.21</text>
+<rect x="747" y="166" width="30" height="14" rx="3" fill="#64b6ff"/>
+<text x="762" y="158" fill="#edf4ff" font-size="14" font-weight="600" text-anchor="middle">18</text>
+<text x="762" y="200" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="middle">12.28</text>
+<text x="14" y="235" fill="#edf4ff" font-size="18" font-weight="700" text-anchor="start">월별 활동 일수</text>
+<text x="489" y="235" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="end">활동일 / 집계일</text>
+<text x="14" y="261" fill="#edf4ff" font-size="16" font-weight="700" text-anchor="start">10월</text>
+<text x="64" y="261" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="start">3–31일</text>
+<rect x="149" y="251" width="251" height="9" rx="4" fill="#212d3c"/>
+<text x="489" y="261" fill="#edf4ff" font-size="16" font-weight="600" text-anchor="end">0 / 29</text>
+<text x="14" y="287" fill="#edf4ff" font-size="16" font-weight="700" text-anchor="start">11월</text>
+<text x="64" y="287" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="start">1–30일</text>
+<rect x="149" y="277" width="251" height="9" rx="4" fill="#212d3c"/>
+<rect x="149" y="277" width="159" height="9" rx="4" fill="#64b6ff"/>
+<text x="489" y="287" fill="#edf4ff" font-size="16" font-weight="600" text-anchor="end">19 / 30</text>
+<text x="14" y="313" fill="#edf4ff" font-size="16" font-weight="700" text-anchor="start">12월</text>
+<text x="64" y="313" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="start">1–31일</text>
+<rect x="149" y="303" width="251" height="9" rx="4" fill="#212d3c"/>
+<rect x="149" y="303" width="89" height="9" rx="4" fill="#64b6ff"/>
+<text x="489" y="313" fill="#edf4ff" font-size="16" font-weight="600" text-anchor="end">11 / 31</text>
+<rect x="517" y="219" width="1" height="122" rx="3" fill="#212d3c"/>
+<text x="543" y="235" fill="#edf4ff" font-size="18" font-weight="700" text-anchor="start">최장 연속 활동</text>
+<text x="543" y="285" fill="#64b6ff" font-size="34" font-weight="700" text-anchor="start">5주</text>
+<text x="543" y="315" fill="#a4b5cb" font-size="15" font-weight="400" text-anchor="start">월–일 기준 주 1회 이상 기여</text>
+<text x="543" y="339" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="start">첫 주와 이번 주는 집계 기간만 포함</text>
 </svg>
