@@ -109,10 +109,14 @@ def render(data, dark):
         label(489, y, f"{active} / {len(days)}", 16, ink, 600, "end")
 
     box(517, 219, 1, 122, grid)
-    label(543, 235, "최장 연속 활동", 18, ink, 700)
-    label(543, 285, f"{longest}주", 34, blue, 700)
-    label(543, 315, "월–일 기준 주 1회 이상 기여", 15, muted)
-    label(543, 339, "첫 주와 이번 주는 집계 기간만 포함", 14, muted)
+    # Normalize by days, so partial calendar weeks do not lower the average.
+    average = sum(n > 0 for n in counts) * 7 / len(counts)
+    label(536, 237, "최장 연속 활동", 16, ink, 700)
+    label(675, 237, "주평균 활동일", 16, ink, 700)
+    label(536, 280, f"{longest}주", 30, blue, 700)
+    label(675, 280, f"{average:.1f}일", 30, blue, 700)
+    label(536, 312, "연속 활동은 월~일 중 1회 이상 기여", 14, muted)
+    label(536, 336, "주평균은 최근 90일을 7일로 환산", 14, muted)
     add("</svg>")
     output = "\n".join(svg)
     ET.fromstring(output)
