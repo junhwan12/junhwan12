@@ -26,7 +26,7 @@ Linux를 기반으로 인프라 전반의 기술을 학습하고, 각 구성 요
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard-dark.svg">
-  <img src="assets/dashboard-light.svg" width="100%" alt="최근 365일 GitHub 기여 요약, 주간 추이와 공개 저장소별 커밋">
+  <img src="assets/dashboard-light.svg" width="800" alt="최근 365일 GitHub 기여 요약, 주간 추이와 공개 저장소별 커밋 및 활동 유형">
 </picture>
 
 ## Certifications
