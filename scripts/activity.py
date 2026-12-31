@@ -93,7 +93,10 @@ def render(data, dark):
         if count:
             box(x-15, 180-max(3, h), 30, max(3, h), blue, 3)
         label(x, 172-h, count, 14, ink if count else muted, 600, "middle")
-        label(x, 200, max(dates[0], monday).strftime("%m.%d"), 14, muted, anchor="middle")
+        # Assign each Monday–Sunday week to the month containing its Thursday.
+        thursday = monday + timedelta(days=3)
+        week_number = (thursday.day - 1) // 7 + 1
+        label(x, 200, f"{thursday.month}월 {week_number}주", 13, muted, anchor="middle")
 
     label(14, 235, "월별 활동 일수", 18, ink, 700)
     label(489, 235, "활동일 / 집계일", 14, muted, anchor="end")
