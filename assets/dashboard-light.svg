@@ -1,48 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="510" viewBox="0 0 640 510" font-family="DejaVu Sans, sans-serif">
-<title>GitHub activity over 365 days</title>
-<rect x="0" y="0" width="640" height="510" rx="12" fill="#ffffff"/>
-<text x="20" y="30" fill="#142c47" font-size="18" font-weight="700" text-anchor="start">Last 365 days</text>
-<text x="620" y="30" fill="#526780" font-size="16" font-weight="400" text-anchor="end">01 Jan 2026 – 31 Dec 2026</text>
-<rect x="20" y="47" width="600" height="82" rx="10" fill="#e8eff7"/>
-<text x="95" y="74" fill="#526780" font-size="17" font-weight="400" text-anchor="middle">Contributions</text>
-<text x="95" y="113" fill="#142c47" font-size="31" font-weight="700" text-anchor="middle">183</text>
-<text x="245" y="74" fill="#526780" font-size="17" font-weight="400" text-anchor="middle">Active days</text>
-<text x="245" y="113" fill="#142c47" font-size="31" font-weight="700" text-anchor="middle">31</text>
-<text x="395" y="74" fill="#526780" font-size="17" font-weight="400" text-anchor="middle">Commits</text>
-<text x="395" y="113" fill="#142c47" font-size="31" font-weight="700" text-anchor="middle">152</text>
-<text x="545" y="74" fill="#526780" font-size="17" font-weight="400" text-anchor="middle">Pull requests</text>
-<text x="545" y="113" fill="#142c47" font-size="31" font-weight="700" text-anchor="middle">26</text>
-<text x="20" y="168" fill="#142c47" font-size="21" font-weight="700" text-anchor="start">Weekly contributions</text>
-<text x="620" y="168" fill="#526780" font-size="16" font-weight="400" text-anchor="end">52 weeks · excluding today</text>
-<text x="52" y="272" fill="#526780" font-size="15" font-weight="400" text-anchor="end">0</text>
-<rect x="61" y="267" width="559" height="1" rx="3" fill="#e8eff7"/>
-<text x="52" y="234" fill="#526780" font-size="15" font-weight="400" text-anchor="end">32</text>
-<rect x="61" y="229" width="559" height="1" rx="3" fill="#e8eff7"/>
-<text x="52" y="194" fill="#526780" font-size="15" font-weight="400" text-anchor="end">65</text>
-<rect x="61" y="189" width="559" height="1" rx="3" fill="#e8eff7"/>
-<polygon points="61,267 61,267 72,267 83,267 94,267 105,267 116,267 127,267 138,267 149,267 160,267 171,267 182,267 193,267 203,267 214,267 225,267 236,267 247,267 258,267 269,267 280,267 291,267 302,267 313,267 324,267 335,267 346,267 357,267 368,267 379,267 390,267 401,267 412,267 423,267 434,265 445,267 456,267 467,267 478,267 488,267 499,267 510,267 521,267 532,257 543,254 554,241 565,227 576,260 587,261 598,189 609,266 620,232 620,267" fill="#126bc1" opacity=".12"/>
-<polyline points="61,267 72,267 83,267 94,267 105,267 116,267 127,267 138,267 149,267 160,267 171,267 182,267 193,267 203,267 214,267 225,267 236,267 247,267 258,267 269,267 280,267 291,267 302,267 313,267 324,267 335,267 346,267 357,267 368,267 379,267 390,267 401,267 412,267 423,267 434,265 445,267 456,267 467,267 478,267 488,267 499,267 510,267 521,267 532,257 543,254 554,241 565,227 576,260 587,261 598,189 609,266 620,232" stroke="#126bc1" fill="none" stroke-width="3" stroke-linejoin="round"/>
-<text x="61" y="291" fill="#526780" font-size="15" font-weight="400" text-anchor="middle">Jan 01</text>
-<text x="203" y="291" fill="#526780" font-size="15" font-weight="400" text-anchor="middle">Apr 02</text>
-<text x="346" y="291" fill="#526780" font-size="15" font-weight="400" text-anchor="middle">Jul 02</text>
-<text x="488" y="291" fill="#526780" font-size="15" font-weight="400" text-anchor="middle">Oct 01</text>
-<text x="620" y="291" fill="#526780" font-size="15" font-weight="400" text-anchor="end">Dec 24</text>
-<text x="20" y="335" fill="#142c47" font-size="21" font-weight="700" text-anchor="start">Top public repositories</text>
-<text x="620" y="335" fill="#526780" font-size="17" font-weight="400" text-anchor="end">Commits</text>
-<text x="20" y="374" fill="#142c47" font-size="18" font-weight="400" text-anchor="start">zerodefect-podman</text>
-<rect x="360" y="362" width="190" height="10" rx="5" fill="#e8eff7"/>
-<rect x="360" y="362" width="190" height="10" rx="5" fill="#126bc1"/>
-<text x="620" y="374" fill="#142c47" font-size="19" font-weight="700" text-anchor="end">66</text>
-<text x="20" y="411" fill="#142c47" font-size="18" font-weight="400" text-anchor="start">team-zerodefect/zerodefect</text>
-<rect x="360" y="399" width="190" height="10" rx="5" fill="#e8eff7"/>
-<rect x="360" y="399" width="184" height="10" rx="5" fill="#126bc1"/>
-<text x="620" y="411" fill="#142c47" font-size="19" font-weight="700" text-anchor="end">64</text>
-<text x="20" y="448" fill="#142c47" font-size="18" font-weight="400" text-anchor="start">junhwan12</text>
-<rect x="360" y="436" width="190" height="10" rx="5" fill="#e8eff7"/>
-<rect x="360" y="436" width="29" height="10" rx="5" fill="#126bc1"/>
-<text x="620" y="448" fill="#142c47" font-size="19" font-weight="700" text-anchor="end">10</text>
-<text x="20" y="485" fill="#142c47" font-size="18" font-weight="400" text-anchor="start">tada-mvp</text>
-<rect x="360" y="473" width="190" height="10" rx="5" fill="#e8eff7"/>
-<rect x="360" y="473" width="17" height="10" rx="5" fill="#126bc1"/>
-<text x="620" y="485" fill="#142c47" font-size="19" font-weight="700" text-anchor="end">6</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="354" viewBox="0 0 800 354" font-family="Arial, Noto Sans CJK KR, Malgun Gothic, sans-serif">
+<title>최근 365일 GitHub 활동</title>
+<rect x="0" y="0" width="800" height="354" rx="12" fill="#ffffff"/>
+<rect x="10" y="6" width="189" height="60" rx="9" fill="#e8eff7"/>
+<text x="25" y="42" fill="#526780" font-size="16" font-weight="400" text-anchor="start">전체 기여</text>
+<text x="184" y="45" fill="#142c47" font-size="25" font-weight="700" text-anchor="end">183</text>
+<rect x="207" y="6" width="189" height="60" rx="9" fill="#e8eff7"/>
+<text x="222" y="42" fill="#526780" font-size="16" font-weight="400" text-anchor="start">활동일</text>
+<text x="381" y="45" fill="#142c47" font-size="25" font-weight="700" text-anchor="end">31</text>
+<rect x="404" y="6" width="189" height="60" rx="9" fill="#e8eff7"/>
+<text x="419" y="42" fill="#526780" font-size="16" font-weight="400" text-anchor="start">커밋</text>
+<text x="578" y="45" fill="#142c47" font-size="25" font-weight="700" text-anchor="end">152</text>
+<rect x="601" y="6" width="189" height="60" rx="9" fill="#e8eff7"/>
+<text x="616" y="42" fill="#526780" font-size="16" font-weight="400" text-anchor="start">풀 리퀘스트</text>
+<text x="775" y="45" fill="#142c47" font-size="25" font-weight="700" text-anchor="end">26</text>
+<text x="14" y="99" fill="#142c47" font-size="18" font-weight="700" text-anchor="start">주간 기여 추이</text>
+<text x="786" y="99" fill="#526780" font-size="15" font-weight="400" text-anchor="end">최근 365일  ·  2026.01.01 – 2026.12.31</text>
+<text x="38" y="176" fill="#526780" font-size="14" font-weight="400" text-anchor="end">0</text>
+<rect x="48" y="171" width="738" height="1" rx="3" fill="#e8eff7"/>
+<text x="38" y="149" fill="#526780" font-size="14" font-weight="400" text-anchor="end">32</text>
+<rect x="48" y="144" width="738" height="1" rx="3" fill="#e8eff7"/>
+<text x="38" y="121" fill="#526780" font-size="14" font-weight="400" text-anchor="end">65</text>
+<rect x="48" y="116" width="738" height="1" rx="3" fill="#e8eff7"/>
+<polygon points="48,171 48,171 62,171 77,171 91,171 106,171 120,171 135,171 149,171 164,171 178,171 193,171 207,171 222,171 236,171 251,171 265,171 280,171 294,171 308,171 323,171 337,171 352,171 366,171 381,171 395,171 410,171 424,171 439,171 453,171 468,171 482,171 497,171 511,171 526,171 540,169 554,171 569,171 583,171 598,171 612,171 627,171 641,171 656,171 670,164 685,162 699,152 714,143 728,166 743,167 757,116 772,170 786,146 786,171" fill="#126bc1" opacity=".12"/>
+<polyline points="48,171 62,171 77,171 91,171 106,171 120,171 135,171 149,171 164,171 178,171 193,171 207,171 222,171 236,171 251,171 265,171 280,171 294,171 308,171 323,171 337,171 352,171 366,171 381,171 395,171 410,171 424,171 439,171 453,171 468,171 482,171 497,171 511,171 526,171 540,169 554,171 569,171 583,171 598,171 612,171 627,171 641,171 656,171 670,164 685,162 699,152 714,143 728,166 743,167 757,116 772,170 786,146" stroke="#126bc1" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<text x="48" y="192" fill="#526780" font-size="14" font-weight="400" text-anchor="middle">01.01</text>
+<text x="193" y="192" fill="#526780" font-size="14" font-weight="400" text-anchor="middle">03.12</text>
+<text x="337" y="192" fill="#526780" font-size="14" font-weight="400" text-anchor="middle">05.21</text>
+<text x="482" y="192" fill="#526780" font-size="14" font-weight="400" text-anchor="middle">07.30</text>
+<text x="627" y="192" fill="#526780" font-size="14" font-weight="400" text-anchor="middle">10.08</text>
+<text x="786" y="192" fill="#526780" font-size="14" font-weight="400" text-anchor="end">12.24</text>
+<text x="14" y="228" fill="#142c47" font-size="18" font-weight="700" text-anchor="start">공개 저장소별 커밋</text>
+<text x="14" y="256" fill="#142c47" font-size="16" font-weight="400" text-anchor="start">zerodefect-podman</text>
+<rect x="270" y="245" width="142" height="9" rx="4" fill="#e8eff7"/>
+<rect x="270" y="245" width="142" height="9" rx="4" fill="#126bc1"/>
+<text x="462" y="256" fill="#142c47" font-size="16" font-weight="700" text-anchor="end">66</text>
+<text x="14" y="284" fill="#142c47" font-size="16" font-weight="400" text-anchor="start">team-zerodefect/zerodefect</text>
+<rect x="270" y="273" width="142" height="9" rx="4" fill="#e8eff7"/>
+<rect x="270" y="273" width="138" height="9" rx="4" fill="#126bc1"/>
+<text x="462" y="284" fill="#142c47" font-size="16" font-weight="700" text-anchor="end">64</text>
+<text x="14" y="312" fill="#142c47" font-size="16" font-weight="400" text-anchor="start">junhwan12</text>
+<rect x="270" y="301" width="142" height="9" rx="4" fill="#e8eff7"/>
+<rect x="270" y="301" width="22" height="9" rx="4" fill="#126bc1"/>
+<text x="462" y="312" fill="#142c47" font-size="16" font-weight="700" text-anchor="end">10</text>
+<text x="14" y="340" fill="#142c47" font-size="16" font-weight="400" text-anchor="start">tada-mvp</text>
+<rect x="270" y="329" width="142" height="9" rx="4" fill="#e8eff7"/>
+<rect x="270" y="329" width="13" height="9" rx="4" fill="#126bc1"/>
+<text x="462" y="340" fill="#142c47" font-size="16" font-weight="700" text-anchor="end">6</text>
+<rect x="483" y="213" width="1" height="131" rx="3" fill="#e8eff7"/>
+<text x="505" y="228" fill="#142c47" font-size="18" font-weight="700" text-anchor="start">활동 유형</text>
+<circle cx="554" cy="294" r="38" fill="none" stroke="#126bc1" stroke-width="16" stroke-dasharray="203.885 240" stroke-dashoffset="0.000" transform="rotate(-90 554 294)"/>
+<rect x="623" y="245" width="10" height="10" rx="3" fill="#126bc1"/>
+<text x="644" y="256" fill="#142c47" font-size="16" font-weight="400" text-anchor="start">커밋</text>
+<text x="786" y="256" fill="#142c47" font-size="16" font-weight="700" text-anchor="end">152</text>
+<circle cx="554" cy="294" r="38" fill="none" stroke="#43b6af" stroke-width="16" stroke-dasharray="34.875 240" stroke-dashoffset="-203.885" transform="rotate(-90 554 294)"/>
+<rect x="623" y="273" width="10" height="10" rx="3" fill="#43b6af"/>
+<text x="644" y="284" fill="#142c47" font-size="16" font-weight="400" text-anchor="start">풀 리퀘스트</text>
+<text x="786" y="284" fill="#142c47" font-size="16" font-weight="700" text-anchor="end">26</text>
+<rect x="623" y="301" width="10" height="10" rx="3" fill="#9882d8"/>
+<text x="644" y="312" fill="#142c47" font-size="16" font-weight="400" text-anchor="start">리뷰</text>
+<text x="786" y="312" fill="#142c47" font-size="16" font-weight="700" text-anchor="end">0</text>
+<rect x="623" y="329" width="10" height="10" rx="3" fill="#df994b"/>
+<text x="644" y="340" fill="#142c47" font-size="16" font-weight="400" text-anchor="start">이슈</text>
+<text x="786" y="340" fill="#142c47" font-size="16" font-weight="700" text-anchor="end">0</text>
 </svg>
