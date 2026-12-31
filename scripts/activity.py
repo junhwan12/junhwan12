@@ -66,17 +66,17 @@ def render(data, dark):
         add(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{radius}" fill="{color}"/>')
 
     box(0, 0, 800, 354, bg, 12)
-    types = [("커밋", data["totalCommitContributions"]),
-             ("풀 리퀘스트", data["totalPullRequestContributions"]),
-             ("리뷰", data["totalPullRequestReviewContributions"]),
-             ("이슈", data["totalIssueContributions"])]
-    stats = [("전체 기여", sum(counts)), ("활동일", sum(n > 0 for n in counts)),
+    types = [("Commits", data["totalCommitContributions"]),
+             ("PRs", data["totalPullRequestContributions"]),
+             ("Reviews", data["totalPullRequestReviewContributions"]),
+             ("Issues", data["totalIssueContributions"])]
+    stats = [("Contributions", sum(counts)), ("Active Days", sum(n > 0 for n in counts)),
              types[0], types[1]]
     for i, (name, value) in enumerate(stats):
         x = 10+i*197
         box(x, 6, 189, 60, grid, 9)
-        label(x+15, 42, name, 16, muted)
-        label(x+174, 45, f"{value:,}", 25, ink, 700, "end")
+        label(x+12, 42, name, 15, muted)
+        label(x+177, 44, f"{value:,}", 22 if value < 1000 else 18, ink, 700, "end")
 
     label(14, 99, "주간 기여 추이", 18, ink, 700)
     label(786, 99, f"최근 365일  ·  {dates[0]:%Y.%m.%d} – {dates[-1]:%Y.%m.%d}", 15, muted, anchor="end")
