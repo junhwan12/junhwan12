@@ -29,6 +29,8 @@ Linux를 기반으로 인프라 전반의 기술을 학습하고, 각 구성 요
   <img src="assets/dashboard-light.svg" width="800" alt="최근 90일 GitHub 기여 수, 활동 일수와 주 수, 주간 추이, 월별 활동 일수 및 연속 활동 기록">
 </picture>
 
+<sub><a href="https://github.com/junhwan12/junhwan12/blob/main/scripts/activity.py">Automated with Python · GitHub Actions · GraphQL API</a></sub>
+
 ## Certifications
 
 정보처리산업기사 · 데이터분석 준전문가(ADsP)
