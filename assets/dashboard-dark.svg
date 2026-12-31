@@ -2,17 +2,17 @@
 <title>최근 365일 GitHub 활동</title>
 <rect x="0" y="0" width="800" height="354" rx="12" fill="#0d1117"/>
 <rect x="10" y="6" width="189" height="60" rx="9" fill="#212d3c"/>
-<text x="25" y="42" fill="#a4b5cb" font-size="16" font-weight="400" text-anchor="start">전체 기여</text>
-<text x="184" y="45" fill="#edf4ff" font-size="25" font-weight="700" text-anchor="end">183</text>
+<text x="22" y="42" fill="#a4b5cb" font-size="15" font-weight="400" text-anchor="start">Contributions</text>
+<text x="187" y="44" fill="#edf4ff" font-size="22" font-weight="700" text-anchor="end">183</text>
 <rect x="207" y="6" width="189" height="60" rx="9" fill="#212d3c"/>
-<text x="222" y="42" fill="#a4b5cb" font-size="16" font-weight="400" text-anchor="start">활동일</text>
-<text x="381" y="45" fill="#edf4ff" font-size="25" font-weight="700" text-anchor="end">31</text>
+<text x="219" y="42" fill="#a4b5cb" font-size="15" font-weight="400" text-anchor="start">Active Days</text>
+<text x="384" y="44" fill="#edf4ff" font-size="22" font-weight="700" text-anchor="end">31</text>
 <rect x="404" y="6" width="189" height="60" rx="9" fill="#212d3c"/>
-<text x="419" y="42" fill="#a4b5cb" font-size="16" font-weight="400" text-anchor="start">커밋</text>
-<text x="578" y="45" fill="#edf4ff" font-size="25" font-weight="700" text-anchor="end">152</text>
+<text x="416" y="42" fill="#a4b5cb" font-size="15" font-weight="400" text-anchor="start">Commits</text>
+<text x="581" y="44" fill="#edf4ff" font-size="22" font-weight="700" text-anchor="end">152</text>
 <rect x="601" y="6" width="189" height="60" rx="9" fill="#212d3c"/>
-<text x="616" y="42" fill="#a4b5cb" font-size="16" font-weight="400" text-anchor="start">풀 리퀘스트</text>
-<text x="775" y="45" fill="#edf4ff" font-size="25" font-weight="700" text-anchor="end">26</text>
+<text x="613" y="42" fill="#a4b5cb" font-size="15" font-weight="400" text-anchor="start">PRs</text>
+<text x="778" y="44" fill="#edf4ff" font-size="22" font-weight="700" text-anchor="end">26</text>
 <text x="14" y="99" fill="#edf4ff" font-size="18" font-weight="700" text-anchor="start">주간 기여 추이</text>
 <text x="786" y="99" fill="#a4b5cb" font-size="15" font-weight="400" text-anchor="end">최근 365일  ·  2026.01.01 – 2026.12.31</text>
 <text x="38" y="176" fill="#a4b5cb" font-size="14" font-weight="400" text-anchor="end">0</text>
@@ -50,16 +50,16 @@
 <text x="505" y="228" fill="#edf4ff" font-size="18" font-weight="700" text-anchor="start">활동 유형</text>
 <circle cx="554" cy="294" r="38" fill="none" stroke="#64b6ff" stroke-width="16" stroke-dasharray="203.885 240" stroke-dashoffset="0.000" transform="rotate(-90 554 294)"/>
 <rect x="623" y="245" width="10" height="10" rx="3" fill="#64b6ff"/>
-<text x="644" y="256" fill="#edf4ff" font-size="16" font-weight="400" text-anchor="start">커밋</text>
+<text x="644" y="256" fill="#edf4ff" font-size="16" font-weight="400" text-anchor="start">Commits</text>
 <text x="786" y="256" fill="#edf4ff" font-size="16" font-weight="700" text-anchor="end">152</text>
 <circle cx="554" cy="294" r="38" fill="none" stroke="#43b6af" stroke-width="16" stroke-dasharray="34.875 240" stroke-dashoffset="-203.885" transform="rotate(-90 554 294)"/>
 <rect x="623" y="273" width="10" height="10" rx="3" fill="#43b6af"/>
-<text x="644" y="284" fill="#edf4ff" font-size="16" font-weight="400" text-anchor="start">풀 리퀘스트</text>
+<text x="644" y="284" fill="#edf4ff" font-size="16" font-weight="400" text-anchor="start">PRs</text>
 <text x="786" y="284" fill="#edf4ff" font-size="16" font-weight="700" text-anchor="end">26</text>
 <rect x="623" y="301" width="10" height="10" rx="3" fill="#9882d8"/>
-<text x="644" y="312" fill="#edf4ff" font-size="16" font-weight="400" text-anchor="start">리뷰</text>
+<text x="644" y="312" fill="#edf4ff" font-size="16" font-weight="400" text-anchor="start">Reviews</text>
 <text x="786" y="312" fill="#edf4ff" font-size="16" font-weight="700" text-anchor="end">0</text>
 <rect x="623" y="329" width="10" height="10" rx="3" fill="#df994b"/>
-<text x="644" y="340" fill="#edf4ff" font-size="16" font-weight="400" text-anchor="start">이슈</text>
+<text x="644" y="340" fill="#edf4ff" font-size="16" font-weight="400" text-anchor="start">Issues</text>
 <text x="786" y="340" fill="#edf4ff" font-size="16" font-weight="700" text-anchor="end">0</text>
 </svg>
